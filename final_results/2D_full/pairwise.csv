@@ -1,0 +1,10 @@
+from,to,question,n,acc_from,acc_to,wins,losses,p_mcnemar
+direct,step_by_step,Reasoning in general,1050,0.5105,0.4933,328,346,0.512616
+step_by_step,structured,Task structure beyond generic reasoning,1050,0.4933,0.5038,213,202,0.623564
+direct,structured,Total effect of structured prompting,1050,0.5105,0.5038,340,347,0.818956
+direct,direct+clip,Grounding alone,1050,0.5105,0.5486,128,88,0.007817
+structured,structured+clip,"Grounding, with structured reasoning",1050,0.5038,0.5914,245,153,5e-06
+direct+clip,structured+clip,"Structured reasoning, given hints",1050,0.5486,0.5914,309,264,0.06595
+structured+clip,structured+oracle,Perfect vs learned hints,1050,0.5914,0.6629,165,90,3e-06
+direct,direct+scaffold,Scaffolding alone,1050,0.5105,0.4838,145,173,0.129874
+structured,structured+scaffold,"Scaffolding, with structured reasoning",1050,0.5038,0.4743,149,180,0.097989

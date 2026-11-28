@@ -1,0 +1,101 @@
+[
+  {
+    "from": "direct",
+    "to": "step_by_step",
+    "question": "Reasoning in general",
+    "n": 1050,
+    "acc_from": 0.5105,
+    "acc_to": 0.4933,
+    "wins": 328,
+    "losses": 346,
+    "p_mcnemar": 0.512616
+  },
+  {
+    "from": "step_by_step",
+    "to": "structured",
+    "question": "Task structure beyond generic reasoning",
+    "n": 1050,
+    "acc_from": 0.4933,
+    "acc_to": 0.5038,
+    "wins": 213,
+    "losses": 202,
+    "p_mcnemar": 0.623564
+  },
+  {
+    "from": "direct",
+    "to": "structured",
+    "question": "Total effect of structured prompting",
+    "n": 1050,
+    "acc_from": 0.5105,
+    "acc_to": 0.5038,
+    "wins": 340,
+    "losses": 347,
+    "p_mcnemar": 0.818956
+  },
+  {
+    "from": "direct",
+    "to": "direct+clip",
+    "question": "Grounding alone",
+    "n": 1050,
+    "acc_from": 0.5105,
+    "acc_to": 0.5486,
+    "wins": 128,
+    "losses": 88,
+    "p_mcnemar": 0.007817
+  },
+  {
+    "from": "structured",
+    "to": "structured+clip",
+    "question": "Grounding, with structured reasoning",
+    "n": 1050,
+    "acc_from": 0.5038,
+    "acc_to": 0.5914,
+    "wins": 245,
+    "losses": 153,
+    "p_mcnemar": 5e-06
+  },
+  {
+    "from": "direct+clip",
+    "to": "structured+clip",
+    "question": "Structured reasoning, given hints",
+    "n": 1050,
+    "acc_from": 0.5486,
+    "acc_to": 0.5914,
+    "wins": 309,
+    "losses": 264,
+    "p_mcnemar": 0.06595
+  },
+  {
+    "from": "structured+clip",
+    "to": "structured+oracle",
+    "question": "Perfect vs learned hints",
+    "n": 1050,
+    "acc_from": 0.5914,
+    "acc_to": 0.6629,
+    "wins": 165,
+    "losses": 90,
+    "p_mcnemar": 3e-06
+  },
+  {
+    "from": "direct",
+    "to": "direct+scaffold",
+    "question": "Scaffolding alone",
+    "n": 1050,
+    "acc_from": 0.5105,
+    "acc_to": 0.4838,
+    "wins": 145,
+    "losses": 173,
+    "p_mcnemar": 0.129874
+  },
+  {
+    "from": "structured",
+    "to": "structured+scaffold",
+    "question": "Scaffolding, with structured reasoning",
+    "n": 1050,
+    "acc_from": 0.5038,
+    "acc_to": 0.4743,
+    "wins": 149,
+    "losses": 180,
+    "p_mcnemar": 0.097989
+  }
+]
